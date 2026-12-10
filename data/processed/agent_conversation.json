@@ -1,0 +1,98 @@
+[
+    {
+        "role": "user",
+        "message": "Hello, I need help with my order."
+    },
+    {
+        "role": "assistant",
+        "message": "{'error': 'I could not identify your request.'}"
+    },
+    {
+        "role": "user",
+        "message": "My order ID is ORD001627."
+    },
+    {
+        "role": "assistant",
+        "message": "{'error': 'I could not identify your request.'}"
+    },
+    {
+        "role": "user",
+        "message": "Please check my order details ORD001627."
+    },
+    {
+        "role": "assistant",
+        "message": "{'order_id': 'ORD001627', 'customer_id': 'C0878', 'order_date': '2026-03-16', 'order_hour': 22, 'city': 'Mumbai', 'city_tier': 'Metro', 'cuisine_category': 'Biryani', 'membership_level': 'Silver', 'payment_mode': 'UPI', 'weather': 'Clear', 'items_count': 4, 'order_value_inr': 864, 'delivery_distance_km': 3.0, 'promised_eta_min': 33, 'actual_delivery_min': 57, 'restaurant_rating': 3.4, 'customer_age': 29.0, 'customer_tenure_days': 654, 'orders_last_90d': 4, 'avg_order_value_inr': 766, 'refund_requested': 0, 'is_high_value_order': True}"
+    },
+    {
+        "role": "user",
+        "message": "My order was delivered late."
+    },
+    {
+        "role": "assistant",
+        "message": "{'order_id': 'ORD001627', 'promised_eta_min': 33, 'actual_delivery_min': 57, 'delay_min': 24}"
+    },
+    {
+        "role": "user",
+        "message": "Check delivery status of order ORD001627."
+    },
+    {
+        "role": "assistant",
+        "message": "{'order_id': 'ORD001627', 'promised_eta_min': 33, 'actual_delivery_min': 57, 'delay_min': 24}"
+    },
+    {
+        "role": "user",
+        "message": "How many minutes was my order delayed?"
+    },
+    {
+        "role": "assistant",
+        "message": "{'order_id': 'ORD001627', 'promised_eta_min': 33, 'actual_delivery_min': 57, 'delay_min': 24}"
+    },
+    {
+        "role": "user",
+        "message": "Check refund status of order ORD001627."
+    },
+    {
+        "role": "assistant",
+        "message": "{'order_id': 'ORD001627', 'refund_requested': 0, 'status': 'No refund request recorded'}"
+    },
+    {
+        "role": "user",
+        "message": "I want to create a complaint ticket for ORD001627."
+    },
+    {
+        "role": "assistant",
+        "message": "{'ticket_id': '2a2e2b8e', 'order_id': 'ORD001627', 'issue': 'I want to create a complaint ticket for ORD001627.', 'status': 'Created'}"
+    },
+    {
+        "role": "user",
+        "message": "Please create a support ticket for my late delivery ORD001627."
+    },
+    {
+        "role": "assistant",
+        "message": "{'ticket_id': 'f86e13de', 'order_id': 'ORD001627', 'issue': 'Please create a support ticket for my late delivery ORD001627.', 'status': 'Created'}"
+    },
+    {
+        "role": "user",
+        "message": "Can you check my refund again for ORD001627?"
+    },
+    {
+        "role": "assistant",
+        "message": "{'order_id': 'ORD001627', 'refund_requested': 0, 'status': 'No refund request recorded'}"
+    },
+    {
+        "role": "user",
+        "message": "Check delivery status without an order ID."
+    },
+    {
+        "role": "assistant",
+        "message": "{'error': 'Please provide a valid order ID.'}"
+    },
+    {
+        "role": "user",
+        "message": "Thank you for helping me."
+    },
+    {
+        "role": "assistant",
+        "message": "{'error': 'I could not identify your request.'}"
+    }
+]

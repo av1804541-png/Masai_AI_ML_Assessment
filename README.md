@@ -1,68 +1,82 @@
-# Masai AI/ML Assessment Project
+
+# Customer Support AI/ML Project
 
 ## Project Overview
-This project analyzes food delivery orders and customer support tickets to perform customer segmentation and refund-risk prediction.
+An end-to-end AI/ML customer support system for order management,
+refund risk prediction, policy retrieval and complaint handling.
+
+## Project Parts
+
+### Part A - Data Cleaning and Feature Engineering
+- Data auditing and duplicate removal.
+- Missing value handling.
+- Feature engineering.
+- Cleaned and processed datasets.
+
+### Part B - Machine Learning
+- Customer segmentation using KMeans.
+- Refund risk prediction using Random Forest.
+- Model evaluation and fairness analysis.
+
+### Part C - NLP and Text Classification
+- Text preprocessing.
+- Bag of Words and TF-IDF.
+- Sentence embeddings.
+- Text classification models.
+
+### Part D - Retrieval-Augmented Generation
+- Policy document chunking.
+- Semantic search using MiniLM embeddings.
+- Policy retrieval and evaluation.
+
+### Part E - AI Customer Support Agent
+- Order lookup tools.
+- Refund and delivery status tools.
+- Support ticket creation.
+- Conversation memory.
+
+### Part F - API and Deployment
+- FastAPI application.
+- GET /health endpoint.
+- POST /predict-risk endpoint.
+- POST /triage endpoint.
+- POST /ask endpoint.
+- Input validation and error handling.
+- Single and batch prediction.
+- Batch vs real-time consistency testing.
+
+## Model Performance
+- Model: Random Forest
+- ROC-AUC: 0.7790
+- F1-score: 0.3895
+- Threshold: 0.50
+
+## API Testing
+See `docs/api_log.md`.
+
+## Model Documentation
+See `docs/model_card.md`.
+
+## Monitoring
+See `docs/monitoring_signals.md`.
+
+## Responsible AI
+See `docs/responsible_ai_checklist.md`.
 
 ## Project Structure
 
-- data/raw: Original datasets
-- data/processed: Cleaned and feature-engineered datasets
-- src: Python source code
-- docs: Project documentation
-- models: Trained machine learning models
+- `data/raw/` - Original datasets and policies
+- `data/processed/` - Cleaned datasets and outputs
+- `src/` - Source code
+- `models/` - Saved ML models
+- `docs/` - Reports and documentation
+- `prompts/` - System prompts
+- `app.py` - FastAPI application
 
-## Part A: Data Cleaning and Feature Engineering
+## Running the API
 
-- Data quality audit
-- Missing value handling
-- Duplicate removal
-- Outlier analysis
-- Feature engineering
-- One-hot encoding
-- Membership ordinal encoding
+Run from the project root:
 
-### Output Files
-- orders_clean.csv
-- orders_features.csv
-- docs/data_audit.md
-
-## Part B: Machine Learning
-
-### Customer Segmentation
-- Customer-level aggregation
-- K-Means clustering (K=2 to K=6)
-- Silhouette score evaluation
-- Selected K=3
-
-### Refund-Risk Prediction
-- Baseline model
-- Logistic Regression
-- Random Forest
-- XGBoost
-- GridSearchCV
-- RandomizedSearchCV
-- L1 and L2 regularization
-- Threshold and cost analysis
-
-### Fairness Analysis
-- Metro vs Tier-2 comparison
-- Precision, Recall, F1-score
-- False Positive Rate
-- False Negative Rate
-
-### Model Deployment Preparation
-- Model versioning
-- Model metadata
-- Prediction function
-
-## Technologies
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- XGBoost
-- Matplotlib
-- Google Colab
-
-## How to Run
-Run the notebook cells in sequence after uploading the raw datasets.
+```bash
+uvicorn app:app --host 0.0.0.0 --port 8000
+```
