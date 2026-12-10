@@ -1,0 +1,8 @@
+{
+    "version": "1.0",
+    "model": "Random Forest",
+    "threshold": 0.5,
+    "roc_auc": 0.779020979020979,
+    "f1_score": 0.3894736842105263,
+    "created_at": "2026-12-10T05:30:58.573996"
+}
